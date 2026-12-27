@@ -104,6 +104,6 @@ const [followers, stars] = await Promise.all([
   publicCount("EternalMonitor stars", "https://api.github.com/repos/sidebandstudio/EternalMonitor", text => JSON.parse(text).stargazers_count, headers),
 ]);
 if (followers !== null) next = replaceCount(next, "FOLLOWERS", `${formatCount(followers)} followers / 1M+ likes`);
-if (stars !== null) next = replaceCount(next, "STARS", `500+ users / ${stars.toLocaleString("en-US")} GitHub stars`);
+if (stars !== null) next = replaceCount(next, "STARS", `1,000+ users / ${stars.toLocaleString("en-US")} GitHub stars`);
 if (next !== svg) await writeFile(path, next);
 console.log(next !== svg ? "Desktop reel refreshed." : "Desktop reel is current.");
